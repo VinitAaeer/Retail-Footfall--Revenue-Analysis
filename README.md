@@ -59,4 +59,4 @@ Screenshots: [What Happened](images/what-Happened.png) · [Why It Happened](imag
 
 ## Author
 
-[Your Name] | [LinkedIn link]
+Vinit Vijay Aaeer | www.linkedin.com/in/vinitaaeer
