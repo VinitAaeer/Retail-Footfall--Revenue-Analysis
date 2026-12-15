@@ -1,0 +1,13 @@
+store_key,region,store_name,state,city,store_type
+S01,West,Andheri,Maharashtra,Mumbai,Mall
+S02,West,Pune Camp,Maharashtra,Pune,High street
+S03,West,Adajan,Gujarat,Surat,Mall
+S04,North,Connaught Place,Delhi,Delhi,High street
+S05,North,Sector 17,Chandigarh,Chandigarh,Mall
+S06,North,MI Road,Rajasthan,Jaipur,High street
+S07,South,T Nagar,Tamil Nadu,Chennai,High street
+S08,South,Koramangala,Karnataka,Bengaluru,Mall
+S09,South,Banjara Hills,Telangana,Hyderabad,Mall
+S10,East,Salt Lake,West Bengal,Kolkata,Mall
+S11,East,Saheed Nagar,Odisha,Bhubaneswar,High street
+S12,East,GS Road,Assam,Guwahati,High street

@@ -1,0 +1,301 @@
+product_key,product_name,category,sub_category,brand,list_price,unit_cost
+P0001,Electronics item 001,Electronics,Audio,Brand A,1130,786.17
+P0002,Electronics item 002,Electronics,Mobile Accessories,Brand B,1580,1127.83
+P0003,Electronics item 003,Electronics,Small Appliances,Brand C,300,219.99
+P0004,Electronics item 004,Electronics,Storage,Brand D,990,712.82
+P0005,Electronics item 005,Electronics,Audio,Brand E,890,619.91
+P0006,Electronics item 006,Electronics,Mobile Accessories,Brand F,1740,1269.98
+P0007,Electronics item 007,Electronics,Small Appliances,Brand G,950,686.46
+P0008,Electronics item 008,Electronics,Storage,Brand H,1280,871.56
+P0009,Electronics item 009,Electronics,Audio,Brand A,1190,796.67
+P0010,Electronics item 010,Electronics,Mobile Accessories,Brand B,1740,1234.04
+P0011,Electronics item 011,Electronics,Small Appliances,Brand C,780,538.06
+P0012,Electronics item 012,Electronics,Storage,Brand D,2250,1636.92
+P0013,Electronics item 013,Electronics,Audio,Brand E,650,441.11
+P0014,Electronics item 014,Electronics,Mobile Accessories,Brand F,1340,895.21
+P0015,Electronics item 015,Electronics,Small Appliances,Brand G,1230,876.76
+P0016,Electronics item 016,Electronics,Storage,Brand H,4490,3289.94
+P0017,Electronics item 017,Electronics,Audio,Brand A,610,421.47
+P0018,Electronics item 018,Electronics,Mobile Accessories,Brand B,1430,969.92
+P0019,Electronics item 019,Electronics,Small Appliances,Brand C,830,579.59
+P0020,Electronics item 020,Electronics,Storage,Brand D,480,341.71
+P0021,Electronics item 021,Electronics,Audio,Brand E,1570,1135.56
+P0022,Electronics item 022,Electronics,Mobile Accessories,Brand F,370,254.14
+P0023,Electronics item 023,Electronics,Small Appliances,Brand G,550,396.73
+P0024,Electronics item 024,Electronics,Storage,Brand H,980,671.48
+P0025,Electronics item 025,Electronics,Audio,Brand A,1730,1167.37
+P0026,Electronics item 026,Electronics,Mobile Accessories,Brand B,1500,998.27
+P0027,Electronics item 027,Electronics,Small Appliances,Brand C,1120,796.92
+P0028,Electronics item 028,Electronics,Storage,Brand D,300,215.9
+P0029,Electronics item 029,Electronics,Audio,Brand E,630,444.03
+P0030,Electronics item 030,Electronics,Mobile Accessories,Brand F,730,491.3
+P0031,Electronics item 031,Electronics,Small Appliances,Brand G,470,328.05
+P0032,Electronics item 032,Electronics,Storage,Brand H,300,215.56
+P0033,Electronics item 033,Electronics,Audio,Brand A,1020,717.83
+P0034,Electronics item 034,Electronics,Mobile Accessories,Brand B,1530,1050.0
+P0035,Electronics item 035,Electronics,Small Appliances,Brand C,690,479.94
+P0036,Electronics item 036,Electronics,Storage,Brand D,1710,1186.05
+P0037,Electronics item 037,Electronics,Audio,Brand E,350,238.48
+P0038,Electronics item 038,Electronics,Mobile Accessories,Brand F,450,308.11
+P0039,Electronics item 039,Electronics,Small Appliances,Brand G,1000,711.33
+P0040,Electronics item 040,Electronics,Storage,Brand H,650,467.92
+P0041,Electronics item 041,Electronics,Audio,Brand A,1440,998.56
+P0042,Electronics item 042,Electronics,Mobile Accessories,Brand B,1270,859.39
+P0043,Electronics item 043,Electronics,Small Appliances,Brand C,690,463.2
+P0044,Electronics item 044,Electronics,Storage,Brand D,370,258.01
+P0045,Electronics item 045,Electronics,Audio,Brand E,630,441.05
+P0046,Electronics item 046,Electronics,Mobile Accessories,Brand F,1290,920.73
+P0047,Electronics item 047,Electronics,Small Appliances,Brand G,1480,1023.67
+P0048,Electronics item 048,Electronics,Storage,Brand H,660,468.02
+P0049,Electronics item 049,Electronics,Audio,Brand A,300,201.34
+P0050,Electronics item 050,Electronics,Mobile Accessories,Brand B,330,241.67
+P0051,Electronics item 051,Electronics,Small Appliances,Brand C,1210,863.92
+P0052,Electronics item 052,Electronics,Storage,Brand D,680,498.33
+P0053,Electronics item 053,Electronics,Audio,Brand E,690,493.48
+P0054,Electronics item 054,Electronics,Mobile Accessories,Brand F,450,307.83
+P0055,Electronics item 055,Electronics,Small Appliances,Brand G,440,320.4
+P0056,Electronics item 056,Electronics,Storage,Brand H,1690,1147.79
+P0057,Electronics item 057,Electronics,Audio,Brand A,1250,881.93
+P0058,Electronics item 058,Electronics,Mobile Accessories,Brand B,580,420.48
+P0059,Electronics item 059,Electronics,Small Appliances,Brand C,950,679.59
+P0060,Electronics item 060,Electronics,Storage,Brand D,1070,758.54
+P0061,Electronics item 061,Electronics,Audio,Brand E,2990,2124.36
+P0062,Electronics item 062,Electronics,Mobile Accessories,Brand F,420,291.52
+P0063,Electronics item 063,Electronics,Small Appliances,Brand G,1060,741.55
+P0064,Electronics item 064,Electronics,Storage,Brand H,1680,1134.2
+P0065,Electronics item 065,Electronics,Audio,Brand A,2700,1906.56
+P0066,Electronics item 066,Electronics,Mobile Accessories,Brand B,560,408.66
+P0067,Electronics item 067,Electronics,Small Appliances,Brand C,670,461.82
+P0068,Electronics item 068,Electronics,Storage,Brand D,1450,966.56
+P0069,Electronics item 069,Electronics,Audio,Brand E,300,209.63
+P0070,Electronics item 070,Electronics,Mobile Accessories,Brand F,1140,764.7
+P0071,Electronics item 071,Electronics,Small Appliances,Brand G,4020,2811.38
+P0072,Electronics item 072,Electronics,Storage,Brand H,1230,867.18
+P0073,Electronics item 073,Electronics,Audio,Brand A,300,205.11
+P0074,Electronics item 074,Electronics,Mobile Accessories,Brand B,490,343.71
+P0075,Electronics item 075,Electronics,Small Appliances,Brand C,570,379.91
+P0076,Electronics item 076,Electronics,Storage,Brand D,2000,1455.46
+P0077,Electronics item 077,Electronics,Audio,Brand E,800,563.03
+P0078,Electronics item 078,Electronics,Mobile Accessories,Brand F,300,213.62
+P0079,Electronics item 079,Electronics,Small Appliances,Brand G,860,615.67
+P0080,Electronics item 080,Electronics,Storage,Brand H,990,665.82
+P0081,Electronics item 081,Electronics,Audio,Brand A,620,422.29
+P0082,Electronics item 082,Electronics,Mobile Accessories,Brand B,440,309.69
+P0083,Electronics item 083,Electronics,Small Appliances,Brand C,4440,3210.5
+P0084,Electronics item 084,Electronics,Storage,Brand D,1690,1161.37
+P0085,Electronics item 085,Electronics,Audio,Brand E,1810,1240.51
+P0086,Electronics item 086,Electronics,Mobile Accessories,Brand F,800,546.33
+P0087,Electronics item 087,Electronics,Small Appliances,Brand G,550,372.09
+P0088,Electronics item 088,Electronics,Storage,Brand H,640,445.09
+P0089,Electronics item 089,Electronics,Audio,Brand A,350,254.6
+P0090,Electronics item 090,Electronics,Mobile Accessories,Brand B,2940,2138.43
+P0091,Electronics item 091,Electronics,Small Appliances,Brand C,820,575.08
+P0092,Electronics item 092,Electronics,Storage,Brand D,2400,1725.7
+P0093,Electronics item 093,Electronics,Audio,Brand E,660,456.16
+P0094,Electronics item 094,Electronics,Mobile Accessories,Brand F,1240,889.42
+P0095,Electronics item 095,Electronics,Small Appliances,Brand G,1030,752.49
+P0096,Electronics item 096,Electronics,Storage,Brand H,320,215.55
+P0097,Electronics item 097,Electronics,Audio,Brand A,3280,2216.39
+P0098,Electronics item 098,Electronics,Mobile Accessories,Brand B,680,480.73
+P0099,Electronics item 099,Electronics,Small Appliances,Brand C,390,267.82
+P0100,Electronics item 100,Electronics,Storage,Brand D,1460,1070.22
+P0101,Stationery item 001,Stationery,Paper,Brand A,120,83.32
+P0102,Stationery item 002,Stationery,Writing,Brand B,140,98.07
+P0103,Stationery item 003,Stationery,Office Supplies,Brand C,130,95.26
+P0104,Stationery item 004,Stationery,Art,Brand D,40,28.82
+P0105,Stationery item 005,Stationery,Paper,Brand E,80,58.07
+P0106,Stationery item 006,Stationery,Writing,Brand F,70,51.93
+P0107,Stationery item 007,Stationery,Office Supplies,Brand G,200,147.44
+P0108,Stationery item 008,Stationery,Art,Brand H,120,83.15
+P0109,Stationery item 009,Stationery,Paper,Brand A,160,114.02
+P0110,Stationery item 010,Stationery,Writing,Brand B,100,71.92
+P0111,Stationery item 011,Stationery,Office Supplies,Brand C,160,120.45
+P0112,Stationery item 012,Stationery,Art,Brand D,110,82.56
+P0113,Stationery item 013,Stationery,Paper,Brand E,110,79.64
+P0114,Stationery item 014,Stationery,Writing,Brand F,130,89.91
+P0115,Stationery item 015,Stationery,Office Supplies,Brand G,130,92.84
+P0116,Stationery item 016,Stationery,Art,Brand H,480,348.92
+P0117,Stationery item 017,Stationery,Paper,Brand A,80,59.35
+P0118,Stationery item 018,Stationery,Writing,Brand B,50,37.03
+P0119,Stationery item 019,Stationery,Office Supplies,Brand C,140,96.86
+P0120,Stationery item 020,Stationery,Art,Brand D,80,59.31
+P0121,Stationery item 021,Stationery,Paper,Brand E,40,28.89
+P0122,Stationery item 022,Stationery,Writing,Brand F,70,52.25
+P0123,Stationery item 023,Stationery,Office Supplies,Brand G,400,285.48
+P0124,Stationery item 024,Stationery,Art,Brand H,70,51.17
+P0125,Stationery item 025,Stationery,Paper,Brand A,50,35.83
+P0126,Stationery item 026,Stationery,Writing,Brand B,390,273.41
+P0127,Stationery item 027,Stationery,Office Supplies,Brand C,70,52.0
+P0128,Stationery item 028,Stationery,Art,Brand D,590,406.39
+P0129,Stationery item 029,Stationery,Paper,Brand E,100,69.45
+P0130,Stationery item 030,Stationery,Writing,Brand F,310,218.97
+P0131,Stationery item 031,Stationery,Office Supplies,Brand G,100,75.03
+P0132,Stationery item 032,Stationery,Art,Brand H,150,105.67
+P0133,Stationery item 033,Stationery,Paper,Brand A,110,76.15
+P0134,Stationery item 034,Stationery,Writing,Brand B,110,75.68
+P0135,Stationery item 035,Stationery,Office Supplies,Brand C,140,96.3
+P0136,Stationery item 036,Stationery,Art,Brand D,160,117.28
+P0137,Stationery item 037,Stationery,Paper,Brand E,130,91.9
+P0138,Stationery item 038,Stationery,Writing,Brand F,120,89.64
+P0139,Stationery item 039,Stationery,Office Supplies,Brand G,80,54.97
+P0140,Stationery item 040,Stationery,Art,Brand H,110,77.22
+P0141,Stationery item 041,Stationery,Paper,Brand A,290,207.05
+P0142,Stationery item 042,Stationery,Writing,Brand B,80,56.87
+P0143,Stationery item 043,Stationery,Office Supplies,Brand C,140,96.78
+P0144,Stationery item 044,Stationery,Art,Brand D,230,158.18
+P0145,Stationery item 045,Stationery,Paper,Brand E,160,110.58
+P0146,Stationery item 046,Stationery,Writing,Brand F,200,149.8
+P0147,Stationery item 047,Stationery,Office Supplies,Brand G,70,51.92
+P0148,Stationery item 048,Stationery,Art,Brand H,140,102.24
+P0149,Stationery item 049,Stationery,Paper,Brand A,100,69.37
+P0150,Stationery item 050,Stationery,Writing,Brand B,100,72.1
+P0151,Stationery item 051,Stationery,Office Supplies,Brand C,270,193.68
+P0152,Stationery item 052,Stationery,Art,Brand D,110,80.31
+P0153,Stationery item 053,Stationery,Paper,Brand E,140,97.17
+P0154,Stationery item 054,Stationery,Writing,Brand F,50,35.7
+P0155,Stationery item 055,Stationery,Office Supplies,Brand G,310,220.24
+P0156,Stationery item 056,Stationery,Art,Brand H,190,134.44
+P0157,Stationery item 057,Stationery,Paper,Brand A,120,88.0
+P0158,Stationery item 058,Stationery,Writing,Brand B,100,75.23
+P0159,Stationery item 059,Stationery,Office Supplies,Brand C,170,122.17
+P0160,Stationery item 060,Stationery,Art,Brand D,230,166.19
+P0161,Stationery item 061,Stationery,Paper,Brand E,310,226.61
+P0162,Stationery item 062,Stationery,Writing,Brand F,190,137.25
+P0163,Stationery item 063,Stationery,Office Supplies,Brand G,120,84.57
+P0164,Stationery item 064,Stationery,Art,Brand H,210,146.7
+P0165,Stationery item 065,Stationery,Paper,Brand A,180,134.27
+P0166,Stationery item 066,Stationery,Writing,Brand B,120,87.39
+P0167,Stationery item 067,Stationery,Office Supplies,Brand C,180,132.53
+P0168,Stationery item 068,Stationery,Art,Brand D,180,135.25
+P0169,Stationery item 069,Stationery,Paper,Brand E,120,90.36
+P0170,Stationery item 070,Stationery,Writing,Brand F,90,65.41
+P0171,Stationery item 071,Stationery,Office Supplies,Brand G,170,126.01
+P0172,Stationery item 072,Stationery,Art,Brand H,70,49.16
+P0173,Stationery item 073,Stationery,Paper,Brand A,60,41.45
+P0174,Stationery item 074,Stationery,Writing,Brand B,140,101.45
+P0175,Stationery item 075,Stationery,Office Supplies,Brand C,170,121.98
+P0176,Stationery item 076,Stationery,Art,Brand D,140,103.46
+P0177,Stationery item 077,Stationery,Paper,Brand E,150,107.92
+P0178,Stationery item 078,Stationery,Writing,Brand F,40,30.04
+P0179,Stationery item 079,Stationery,Office Supplies,Brand G,170,117.71
+P0180,Stationery item 080,Stationery,Art,Brand H,270,197.47
+P0181,Stationery item 081,Stationery,Paper,Brand A,190,140.55
+P0182,Stationery item 082,Stationery,Writing,Brand B,190,134.52
+P0183,Stationery item 083,Stationery,Office Supplies,Brand C,140,103.45
+P0184,Stationery item 084,Stationery,Art,Brand D,140,99.43
+P0185,Stationery item 085,Stationery,Paper,Brand E,110,76.49
+P0186,Stationery item 086,Stationery,Writing,Brand F,150,112.71
+P0187,Stationery item 087,Stationery,Office Supplies,Brand G,70,49.81
+P0188,Stationery item 088,Stationery,Art,Brand H,270,195.43
+P0189,Stationery item 089,Stationery,Paper,Brand A,80,59.21
+P0190,Stationery item 090,Stationery,Writing,Brand B,190,135.11
+P0191,Stationery item 091,Stationery,Office Supplies,Brand C,250,183.92
+P0192,Stationery item 092,Stationery,Art,Brand D,190,131.58
+P0193,Stationery item 093,Stationery,Paper,Brand E,430,313.84
+P0194,Stationery item 094,Stationery,Writing,Brand F,40,29.05
+P0195,Stationery item 095,Stationery,Office Supplies,Brand G,90,61.64
+P0196,Stationery item 096,Stationery,Art,Brand H,250,185.86
+P0197,Stationery item 097,Stationery,Paper,Brand A,60,43.02
+P0198,Stationery item 098,Stationery,Writing,Brand B,80,56.46
+P0199,Stationery item 099,Stationery,Office Supplies,Brand C,160,118.44
+P0200,Stationery item 100,Stationery,Art,Brand D,60,45.35
+P0201,Footwear item 001,Footwear,Sports,Brand A,920,594.08
+P0202,Footwear item 002,Footwear,Casual,Brand B,1130,716.45
+P0203,Footwear item 003,Footwear,Formal,Brand C,960,607.65
+P0204,Footwear item 004,Footwear,Sandals,Brand D,1010,635.2
+P0205,Footwear item 005,Footwear,Sports,Brand E,630,400.96
+P0206,Footwear item 006,Footwear,Casual,Brand F,990,633.68
+P0207,Footwear item 007,Footwear,Formal,Brand G,740,496.03
+P0208,Footwear item 008,Footwear,Sandals,Brand H,790,495.61
+P0209,Footwear item 009,Footwear,Sports,Brand A,1360,907.11
+P0210,Footwear item 010,Footwear,Casual,Brand B,470,302.09
+P0211,Footwear item 011,Footwear,Formal,Brand C,300,189.23
+P0212,Footwear item 012,Footwear,Sandals,Brand D,1310,901.59
+P0213,Footwear item 013,Footwear,Sports,Brand E,990,666.35
+P0214,Footwear item 014,Footwear,Casual,Brand F,1750,1101.89
+P0215,Footwear item 015,Footwear,Formal,Brand G,610,387.5
+P0216,Footwear item 016,Footwear,Sandals,Brand H,860,581.52
+P0217,Footwear item 017,Footwear,Sports,Brand A,940,642.18
+P0218,Footwear item 018,Footwear,Casual,Brand B,670,452.57
+P0219,Footwear item 019,Footwear,Formal,Brand C,580,374.02
+P0220,Footwear item 020,Footwear,Sandals,Brand D,1350,933.79
+P0221,Footwear item 021,Footwear,Sports,Brand E,450,283.77
+P0222,Footwear item 022,Footwear,Casual,Brand F,530,333.79
+P0223,Footwear item 023,Footwear,Formal,Brand G,840,566.02
+P0224,Footwear item 024,Footwear,Sandals,Brand H,1430,905.27
+P0225,Footwear item 025,Footwear,Sports,Brand A,690,477.26
+P0226,Footwear item 026,Footwear,Casual,Brand B,650,441.19
+P0227,Footwear item 027,Footwear,Formal,Brand C,820,545.12
+P0228,Footwear item 028,Footwear,Sandals,Brand D,1080,744.59
+P0229,Footwear item 029,Footwear,Sports,Brand E,760,505.51
+P0230,Footwear item 030,Footwear,Casual,Brand F,1530,1024.87
+P0231,Footwear item 031,Footwear,Formal,Brand G,1570,999.77
+P0232,Footwear item 032,Footwear,Sandals,Brand H,840,549.08
+P0233,Footwear item 033,Footwear,Sports,Brand A,2390,1517.34
+P0234,Footwear item 034,Footwear,Casual,Brand B,930,600.18
+P0235,Footwear item 035,Footwear,Formal,Brand C,1540,1009.07
+P0236,Footwear item 036,Footwear,Sandals,Brand D,1060,709.02
+P0237,Footwear item 037,Footwear,Sports,Brand E,1050,686.68
+P0238,Footwear item 038,Footwear,Casual,Brand F,410,272.99
+P0239,Footwear item 039,Footwear,Formal,Brand G,510,320.98
+P0240,Footwear item 040,Footwear,Sandals,Brand H,780,513.47
+P0241,Footwear item 041,Footwear,Sports,Brand A,1560,1037.06
+P0242,Footwear item 042,Footwear,Casual,Brand B,1070,720.47
+P0243,Footwear item 043,Footwear,Formal,Brand C,780,522.65
+P0244,Footwear item 044,Footwear,Sandals,Brand D,1230,835.13
+P0245,Footwear item 045,Footwear,Sports,Brand E,1530,1002.87
+P0246,Footwear item 046,Footwear,Casual,Brand F,900,585.72
+P0247,Footwear item 047,Footwear,Formal,Brand G,1010,682.38
+P0248,Footwear item 048,Footwear,Sandals,Brand H,940,646.52
+P0249,Footwear item 049,Footwear,Sports,Brand A,870,575.36
+P0250,Footwear item 050,Footwear,Casual,Brand B,610,395.13
+P0251,Footwear item 051,Footwear,Formal,Brand C,590,389.17
+P0252,Footwear item 052,Footwear,Sandals,Brand D,1220,770.74
+P0253,Footwear item 053,Footwear,Sports,Brand E,1550,977.53
+P0254,Footwear item 054,Footwear,Casual,Brand F,780,506.26
+P0255,Footwear item 055,Footwear,Formal,Brand G,770,498.74
+P0256,Footwear item 056,Footwear,Sandals,Brand H,360,226.07
+P0257,Footwear item 057,Footwear,Sports,Brand A,330,225.57
+P0258,Footwear item 058,Footwear,Casual,Brand B,1780,1134.11
+P0259,Footwear item 059,Footwear,Formal,Brand C,630,399.99
+P0260,Footwear item 060,Footwear,Sandals,Brand D,300,207.08
+P0261,Footwear item 061,Footwear,Sports,Brand E,3020,2047.44
+P0262,Footwear item 062,Footwear,Casual,Brand F,680,457.22
+P0263,Footwear item 063,Footwear,Formal,Brand G,410,267.56
+P0264,Footwear item 064,Footwear,Sandals,Brand H,950,596.32
+P0265,Footwear item 065,Footwear,Sports,Brand A,1340,886.62
+P0266,Footwear item 066,Footwear,Casual,Brand B,1260,803.82
+P0267,Footwear item 067,Footwear,Formal,Brand C,1410,976.12
+P0268,Footwear item 068,Footwear,Sandals,Brand D,550,375.31
+P0269,Footwear item 069,Footwear,Sports,Brand E,1760,1119.97
+P0270,Footwear item 070,Footwear,Casual,Brand F,1820,1188.3
+P0271,Footwear item 071,Footwear,Formal,Brand G,1860,1258.94
+P0272,Footwear item 072,Footwear,Sandals,Brand H,1020,671.14
+P0273,Footwear item 073,Footwear,Sports,Brand A,750,479.21
+P0274,Footwear item 074,Footwear,Casual,Brand B,720,453.56
+P0275,Footwear item 075,Footwear,Formal,Brand C,410,264.97
+P0276,Footwear item 076,Footwear,Sandals,Brand D,690,459.34
+P0277,Footwear item 077,Footwear,Sports,Brand E,300,189.77
+P0278,Footwear item 078,Footwear,Casual,Brand F,390,266.24
+P0279,Footwear item 079,Footwear,Formal,Brand G,1020,683.24
+P0280,Footwear item 080,Footwear,Sandals,Brand H,790,535.11
+P0281,Footwear item 081,Footwear,Sports,Brand A,1000,651.2
+P0282,Footwear item 082,Footwear,Casual,Brand B,1280,831.15
+P0283,Footwear item 083,Footwear,Formal,Brand C,1090,718.15
+P0284,Footwear item 084,Footwear,Sandals,Brand D,1040,710.56
+P0285,Footwear item 085,Footwear,Sports,Brand E,860,590.85
+P0286,Footwear item 086,Footwear,Casual,Brand F,620,423.53
+P0287,Footwear item 087,Footwear,Formal,Brand G,480,316.76
+P0288,Footwear item 088,Footwear,Sandals,Brand H,700,443.75
+P0289,Footwear item 089,Footwear,Sports,Brand A,870,598.16
+P0290,Footwear item 090,Footwear,Casual,Brand B,920,587.62
+P0291,Footwear item 091,Footwear,Formal,Brand C,1410,901.9
+P0292,Footwear item 092,Footwear,Sandals,Brand D,830,571.22
+P0293,Footwear item 093,Footwear,Sports,Brand E,1180,763.81
+P0294,Footwear item 094,Footwear,Casual,Brand F,440,276.09
+P0295,Footwear item 095,Footwear,Formal,Brand G,1030,693.6
+P0296,Footwear item 096,Footwear,Sandals,Brand H,990,684.88
+P0297,Footwear item 097,Footwear,Sports,Brand A,1760,1158.99
+P0298,Footwear item 098,Footwear,Casual,Brand B,790,542.43
+P0299,Footwear item 099,Footwear,Formal,Brand C,300,207.17
+P0300,Footwear item 100,Footwear,Sandals,Brand D,780,533.68
